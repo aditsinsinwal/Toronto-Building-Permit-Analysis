@@ -1,9 +1,6 @@
-#!/usr/bin/env Rscript
 
 # Fit LASSO and regression-tree models for permit review time.
 # Run after 01_build_dataset.R:
-#   Rscript 02_fit_models.R
-
 suppressPackageStartupMessages({
   library(data.table)
   library(ggplot2)
